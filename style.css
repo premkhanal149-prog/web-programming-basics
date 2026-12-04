@@ -1,0 +1,29 @@
+h1 {
+    color: white;
+    background-color: teal;
+}
+
+/* paragraph color change */
+p {
+    color: red;
+}
+
+h2 {
+    color: blue;
+    background-color: yellow;
+}
+
+h3 {
+    color: green;
+    background-color: lightgray;
+}
+
+body {
+    background-color: rgb(230, 206, 173);
+}
+
+/* class assigned paragraph color change */
+.lead {
+    color: aliceblue;
+}
+
